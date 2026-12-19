@@ -424,7 +424,7 @@ ${glossaryTermsHtml}
       '@type': 'FAQPage',
       'mainEntity': [
         { '@type': 'Question', 'name': 'ビジネス実務法務検定3級の試験時間は何分ですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': '試験時間は90分です。IBT（自宅受験）またはCBT（テストセンター）方式の多肢選択式で出題されます。' } },
-        { '@type': 'Question', 'name': 'ビジネス実務法務検定3級の合格基準は何点ですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': '100点満点中70点以上が合格基準です。合格率は年度・回により変動し、東京商工会議所の公式データでは35〜58%程度で推移しています。' } },
+        { '@type': 'Question', 'name': 'ビジネス実務法務検定3級の合格基準は何点ですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': '100点満点中70点以上が合格基準です。合格率は年度・回により変動し、東京商工会議所の公式データでは、3級は直近4回で38〜66%です。' } },
         { '@type': 'Question', 'name': '特許権の存続期間は何年ですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': '特許権の存続期間は出願日から20年です。医薬品等の場合は最大5年延長できます。登録が必要です。' } },
         { '@type': 'Question', 'name': '著作権の保護期間はどれくらいですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': '著作権の保護期間は著作者の死後70年です。登録は不要で、創作と同時に権利が発生します。' } },
         { '@type': 'Question', 'name': '不法行為の成立要件は何ですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': '不法行為（民法第709条）の成立要件は、①故意または過失、②権利・利益の侵害、③損害の発生、④侵害行為と損害の因果関係です。' } },
@@ -446,14 +446,14 @@ ${glossaryTermsHtml}
       <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:8px 12px;font-weight:700">出題形式</td><td style="padding:8px 12px">多肢選択式（100点満点）</td></tr>
       <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:8px 12px;font-weight:700">試験時間</td><td style="padding:8px 12px">${EXAM_CONFIG.duration}分</td></tr>
       <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:8px 12px;font-weight:700">合格基準</td><td style="padding:8px 12px">${EXAM_CONFIG.passingScoreLabel}（絶対評価）</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:8px 12px;font-weight:700">実施時期</td><td style="padding:8px 12px">IBTは随時受験可能。CBTは会場スケジュールによる</td></tr>
+      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:8px 12px;font-weight:700">実施時期</td><td style="padding:8px 12px">${EXAM_CONFIG.schedule}</td></tr>
       <tr><td style="padding:8px 12px;font-weight:700">受験料</td><td style="padding:8px 12px">${EXAM_CONFIG.examFee}</td></tr>
     </tbody>
   </table>
   <p style="color:#888;font-size:0.85rem">※ 試験方式・スケジュール・受験料は変更される場合があります。最新情報は<a href="${EXAM_CONFIG.officialUrl}" style="color:#2563eb" target="_blank" rel="noopener noreferrer">公式サイト</a>でご確認ください。</p>
 
   <h2 style="font-size:1.2rem;font-weight:700;margin:20px 0 8px">出題範囲と法律グループ</h2>
-  <p style="color:#444">試験問題は東京商工会議所発行の公式テキストから高い割合で出題される。4つの法律グループが主な出題範囲となり、特に民法グループの比重が高い。</p>
+  <p style="color:#444">東京商工会議所は、3級の試験はその年度の公式テキストの基礎知識と、それを理解した上での応用力を問うとしています。4つの法律グループが主な出題範囲です。</p>
   <ul style="color:#444;padding-left:20px">
     <li><strong>民法グループ</strong>（民法・借地借家法・破産法・民事再生法・仮登記担保法）：最重要。契約・不法行為・物権が中心</li>
     <li><strong>商法グループ</strong>（商法・会社法・手形法・小切手法・会社更生法）：株主総会・取締役の義務が中心</li>
@@ -511,7 +511,7 @@ ${glossaryTermsHtml}
   <h2 style="font-size:1.2rem;font-weight:700;margin:20px 0 8px">IBT / CBT 方式 受験時の注意事項</h2>
   <p style="color:#444"><strong>環境チェック（IBT）：</strong>指定ブラウザのバージョン確認、安定したインターネット回線の確保、カメラ・マイクが必要な場合あり、試験前に環境テストを必ず実施。</p>
   <p style="color:#444"><strong>画面操作への習熟：</strong>長文はスクロールが発生するため読み飛ばしに注意、マウス操作による選択肢選択に慣れる、フラグ機能（後で見直し）を活用する、IBT対応問題集でPC環境に慣れておく。</p>
-  <p style="color:#444"><strong>時間管理と集中力：</strong>90分を1問約1.8分で配分（難問は飛ばす）、試験開始時間を自分でコントロールできるIBTは自律心が重要、試験直前はリラクゼーションで集中力を整える、見直し時間を10〜15分確保する。</p>
+  <p style="color:#444"><strong>時間管理と集中力：</strong>90分の中で、迷う問題は後回しにして先に進む、IBTは自宅や会社で受けるので、静かな環境と機材を自分で整える、試験直前はリラクゼーションで集中力を整える、見直し時間を10〜15分確保する。</p>
 
   <h2 style="font-size:1.2rem;font-weight:700;margin:20px 0 8px">重要数値・キーワードチートシート</h2>
   <p style="color:#555;font-size:0.9rem;margin-bottom:12px">試験では条文番号・数値・定義の正確な暗記が合否を分ける。以下を確実に覚えること。</p>

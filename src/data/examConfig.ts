@@ -9,9 +9,9 @@ export const EXAM_CONFIG = {
   passingScore: 70,                   // 合格基準（点）
   passingScoreLabel: '100点満点中70点以上',
   format: 'IBT / CBT方式（多肢選択式）',
-  examFee: '7,700円（税込。CBT方式はテストセンター利用料2,200円を含む）',
-  passRateNote: '合格率は年度・回により変動（東京商工会議所の公式データでは第57回57.6%・第58回38.3%・2024年度43.5%・2025年度47.6%）',
-  schedule: '随時（IBT）・CBT会場により異なる',
+  examFee: '5,500円（税込）。CBT方式は別にCBT利用料2,200円がかかり、合わせて7,700円（2026年12月時点）',
+  passRateNote: '合格率は回により変動（東京商工会議所の公式データでは3級は第57回57.6%・第58回38.3%・第59回56.9%・第60回66.3%）',
+  schedule: '年2回の試験期間の中から、受験日時を選んで申し込む（IBT・CBTとも）。2027年度は第61回が6月17日〜7月5日、第62回が10月21日〜11月8日',
   description: '民法・商法・会社法など企業取引に必要な法律知識の基礎を問う検定',
   officialUrl: 'https://kentei.tokyo-cci.or.jp/houmu/',
   topics: [

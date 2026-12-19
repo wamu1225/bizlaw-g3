@@ -39,7 +39,7 @@ export const ExamGuide: React.FC = () => {
         <InfoBadge label="試験時間" value="90分" />
         <InfoBadge label="出題形式" value="多肢選択式" />
         <InfoBadge label="合格基準" value="70点以上" highlight />
-        <InfoBadge label="合格率" value="35〜58%（年度差大）" />
+        <InfoBadge label="合格率" value="38〜66%（回により差が大きい）" />
         <InfoBadge label="試験形式" value="IBT / CBT" />
         <InfoBadge label="受験資格" value="制限なし" />
       </div>
@@ -64,7 +64,7 @@ export const ExamGuide: React.FC = () => {
                 ['出題形式', '多肢選択式（100点満点）'],
                 ['試験時間', `${EXAM_CONFIG.duration}分`],
                 ['合格基準', EXAM_CONFIG.passingScoreLabel + '（絶対評価）'],
-                ['実施時期', 'IBTは随時受験可能。CBTは会場スケジュールによる'],
+                ['実施時期', EXAM_CONFIG.schedule],
                 ['受験料', EXAM_CONFIG.examFee],
               ].map(([item, detail], i) => (
                 <tr key={i} style={{ borderBottom: '1px solid #e2e8f0', background: i % 2 === 0 ? '#fff' : '#f8fafc' }}>
@@ -84,7 +84,7 @@ export const ExamGuide: React.FC = () => {
       <section style={{ marginBottom: '2.5rem' }}>
         <SectionHeader icon={<BookOpen size={18} />} title="出題範囲と法律グループ" />
         <p style={{ fontSize: '0.875rem', marginBottom: '1.25rem' }}>
-          試験問題は東京商工会議所発行の公式テキストから高い割合で出題される。4つの法律グループが主な出題範囲となり、特に民法グループの比重が高い。
+          東京商工会議所は、3級の試験はその年度の公式テキストの基礎知識と、それを理解した上での応用力を問うとしています。4つの法律グループが主な出題範囲です。
         </p>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '0.75rem', marginBottom: '1.5rem' }}>
           {[
@@ -301,7 +301,7 @@ export const ExamGuide: React.FC = () => {
             {
               title: '時間管理と集中力',
               color: '#f0fdf4', border: '#bbf7d0', accent: '#15803d',
-              items: ['90分を1問約1.8分で配分（難問は飛ばす）', '試験開始時間を自分でコントロールできるIBTは自律心が重要', '試験直前はリラクゼーションで集中力を整える', '見直し時間を10〜15分確保する'],
+              items: ['90分の中で、迷う問題は後回しにして先に進む', 'IBTは自宅や会社で受けるので、静かな環境と機材を自分で整える', '試験直前はリラクゼーションで集中力を整える', '見直し時間を10〜15分確保する'],
             },
           ].map(({ title, color, border, accent, items }) => (
             <div key={title} style={{ background: color, border: `1px solid ${border}`, borderRadius: '0.75rem', padding: '1rem' }}>
