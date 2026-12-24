@@ -427,7 +427,7 @@ ${glossaryTermsHtml}
         { '@type': 'Question', 'name': 'ビジネス実務法務検定3級の合格基準は何点ですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': '100点満点中70点以上が合格基準です。合格率は年度・回により変動し、東京商工会議所の公式データでは、3級は直近4回で38〜66%です。' } },
         { '@type': 'Question', 'name': '特許権の存続期間は何年ですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': '特許権の存続期間は出願日から20年です。医薬品等の場合は最大5年延長できます。登録が必要です。' } },
         { '@type': 'Question', 'name': '著作権の保護期間はどれくらいですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': '著作権の保護期間は著作者の死後70年です。登録は不要で、創作と同時に権利が発生します。' } },
-        { '@type': 'Question', 'name': '不法行為の成立要件は何ですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': '不法行為（民法第709条）の成立要件は、①故意または過失、②権利・利益の侵害、③損害の発生、④侵害行為と損害の因果関係です。' } },
+        { '@type': 'Question', 'name': '不法行為の成立要件は何ですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': '不法行為（民法第709条）の成立要件は、①故意または過失、②権利・利益の侵害、③損害の発生、④侵害行為と損害の因果関係に加え、⑤加害者に責任能力があることです。責任能力がないことは加害者側が立証します。' } },
       ]
     },
     bodyHtml: `<div style="background:#eff6ff;border-bottom:1px solid #bfdbfe;padding:10px 16px;font-size:0.88rem;text-align:center;margin-bottom:16px;border-radius:6px;max-width:860px;margin-left:auto;margin-right:auto"><a href="https://study-apps.com/" style="color:#1e3a8a;text-decoration:none;font-weight:600">← study-apps.com 学習サイト集トップへ</a></div><article id="static-fallback" style="font-family:sans-serif;line-height:1.7;max-width:860px;margin:0 auto;padding:24px 16px">
@@ -469,7 +469,7 @@ ${glossaryTermsHtml}
   <h3 style="font-size:1.05rem;font-weight:700;color:#2563eb;margin:16px 0 6px">④ ビジネス上のリスク管理</h3>
   <p style="color:#444">不法行為の成立要件（故意・過失・因果関係）、製造物責任法（PL法=無過失責任）、個人情報保護法（死者の情報は対象外）。数値・要件の暗記が得点に直結。</p>
   <h3 style="font-size:1.05rem;font-weight:700;color:#2563eb;margin:16px 0 6px">⑤ 企業活動に関わる法規制</h3>
-  <p style="color:#444">独占禁止法（不当な取引制限・不公正な取引方法）、下請法の概要。知的財産権の種類ごとの保護期間と登録要否は暗記しておく事項。</p>
+  <p style="color:#444">独占禁止法（不当な取引制限・不公正な取引方法）、取適法（旧下請法）の概要。知的財産権の種類ごとの保護期間と登録要否は暗記しておく事項。</p>
   <h3 style="font-size:1.05rem;font-weight:700;color:#2563eb;margin:16px 0 6px">⑥ 紛争の解決方法</h3>
   <p style="color:#444">民事訴訟・調停・仲裁・ADRの違い。仲裁は仲裁人の判断に当事者が従う義務があり訴訟不可（調停とは異なる）。混同しやすい重要ポイント。</p>
 
