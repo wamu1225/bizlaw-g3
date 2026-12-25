@@ -32,7 +32,7 @@ const chapterColors: Record<number, { bg: string; text: string; accent: string; 
   1: { bg: '#dbeafe', text: '#1e3a8a', accent: '#1d4ed8', light: '#eff6ff' },
   2: { bg: '#e0f2fe', text: '#075985', accent: '#0369a1', light: '#f0f9ff' },
   3: { bg: '#d1fae5', text: '#065f46', accent: '#059669', light: '#ecfdf5' },
-  4: { bg: '#fef3c7', text: '#92400e', accent: '#d97706', light: '#fffbeb' },
+  4: { bg: '#fef3c7', text: '#92400e', accent: '#b45309', light: '#fffbeb' },
   5: { bg: '#ede9fe', text: '#5b21b6', accent: '#7c3aed', light: '#f5f3ff' },
   6: { bg: '#fce7f3', text: '#9d174d', accent: '#db2777', light: '#fdf2f8' },
 };
