@@ -923,3 +923,6 @@ a.brand { color: inherit; }
 .card-linked a.card-link::after { content: ''; position: absolute; inset: 0; }
 .card-linked a.card-link:focus-visible { outline: none; }
 .card-linked:has(a.card-link:focus-visible) { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+/* 回答後に色地になった選択肢では、段落の文字もボタンの白に合わせる（2026-12-25 監督：コントラスト 2.95〜3.25 だった） */
+.quiz-options button .content-p { color: inherit; }
