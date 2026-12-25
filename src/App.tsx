@@ -310,7 +310,7 @@ function App() {
                   <text x={320} y={200} textAnchor="middle" fontSize={18} fontWeight={700} fill="var(--primary-text)">会社更生</text>
                 </svg>
                 <figcaption className="bl-fig-cap">
-                  倒産手続きは、会社を解体して財産を配当する<strong>清算型（破産）</strong>と、事業を続けながら立て直す<strong>再建型</strong>に大別される。再建型はさらに、現経営者が経営を続けながら再建計画を進める<strong>民事再生</strong>（DIP型・法人個人とも利用可）と、経営者を排除し更生管財人が管理する<strong>会社更生</strong>（株式会社のみ）に分かれる。「会社を畳むか続けるか」「続けるなら経営者は残るか」という2段階の分岐で3手続きの位置関係が整理できる。
+                  倒産手続きは、会社を解体して財産を配当する<strong>清算型（破産）</strong>と、事業を続けながら立て直す<strong>再建型</strong>に大別される。再建型はさらに、現経営者が経営を続けながら再建計画を進める<strong>民事再生</strong>（DIP型・法人個人とも利用可）と、経営権が更生管財人に移る<strong>会社更生</strong>（株式会社のみ）に分かれる。「会社を畳むか続けるか」「続けるなら経営者は残るか」という2段階の分岐で3手続きの位置関係が整理できる。
                 </figcaption>
               </figure>
             );
